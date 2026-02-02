@@ -1,4 +1,4 @@
-package com.ionix.prueba.infrastructure.adapters.out.persistence;
+package com.ionix.prueba.users.infrastructure.adapters.out.persistence;
 
 import java.util.List;
 import java.util.Optional;
@@ -6,9 +6,9 @@ import java.util.stream.Collectors;
 
 import org.springframework.stereotype.Component;
 
-import com.ionix.prueba.domain.model.user.User;
-import com.ionix.prueba.domain.ports.out.UserRepositoryPort;
-import com.ionix.prueba.infrastructure.adapters.out.persistence.mapper.UserPersistenceMapper;
+import com.ionix.prueba.users.domain.model.user.User;
+import com.ionix.prueba.users.domain.ports.out.UserRepositoryPort;
+import com.ionix.prueba.users.infrastructure.adapters.out.persistence.mapper.UserPersistenceMapper;
 
 @Component
 public class UserPersistenceAdapter implements UserRepositoryPort {

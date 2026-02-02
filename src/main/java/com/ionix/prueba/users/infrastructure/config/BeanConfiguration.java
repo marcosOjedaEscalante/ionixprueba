@@ -1,11 +1,11 @@
-package com.ionix.prueba.infrastructure.config;
+package com.ionix.prueba.users.infrastructure.config;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 
-import com.ionix.prueba.application.usecases.UserService;
-import com.ionix.prueba.domain.ports.in.UserUseCase;
-import com.ionix.prueba.domain.ports.out.UserRepositoryPort;
+import com.ionix.prueba.users.application.usecases.UserService;
+import com.ionix.prueba.users.domain.ports.in.UserUseCase;
+import com.ionix.prueba.users.domain.ports.out.UserRepositoryPort;
 
 @Configuration
 public class BeanConfiguration {

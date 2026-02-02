@@ -1,4 +1,4 @@
-package com.ionix.prueba.infrastructure.adapters.out.persistence;
+package com.ionix.prueba.users.infrastructure.adapters.out.persistence;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;

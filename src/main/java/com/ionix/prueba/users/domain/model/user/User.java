@@ -1,4 +1,4 @@
-package com.ionix.prueba.domain.model.user;
+package com.ionix.prueba.users.domain.model.user;
 
 public class User {
 

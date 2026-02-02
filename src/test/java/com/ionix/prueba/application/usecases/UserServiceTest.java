@@ -6,13 +6,11 @@ import org.mockito.InjectMocks;
 import org.mockito.Mock;
 import org.mockito.junit.jupiter.MockitoExtension;
 
-// Imports para Aserciones (JUnit 5)
 import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 
-// Imports para Mockito (Verificaciones y Matchers)
 import static org.mockito.Mockito.when;
 
 import java.util.List;
@@ -25,8 +23,9 @@ import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.ArgumentMatchers.anyString;
 import static org.mockito.Mockito.doNothing;
 
-import com.ionix.prueba.domain.model.user.User;
-import com.ionix.prueba.domain.ports.out.UserRepositoryPort;
+import com.ionix.prueba.users.application.usecases.UserService;
+import com.ionix.prueba.users.domain.model.user.User;
+import com.ionix.prueba.users.domain.ports.out.UserRepositoryPort;
 
 @ExtendWith(MockitoExtension.class)
 class UserServiceTest {

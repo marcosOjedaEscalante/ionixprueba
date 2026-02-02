@@ -1,4 +1,4 @@
-package com.ionix.prueba.infrastructure.adapters.out.persistence;
+package com.ionix.prueba.users.infrastructure.adapters.out.persistence;
 
 import java.util.Optional;
 

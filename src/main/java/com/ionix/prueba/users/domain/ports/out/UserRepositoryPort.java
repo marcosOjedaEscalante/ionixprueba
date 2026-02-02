@@ -1,9 +1,9 @@
-package com.ionix.prueba.domain.ports.out;
+package com.ionix.prueba.users.domain.ports.out;
 
 import java.util.List;
 import java.util.Optional;
 
-import com.ionix.prueba.domain.model.user.User;
+import com.ionix.prueba.users.domain.model.user.User;
 
 public interface UserRepositoryPort {
     

@@ -1,4 +1,4 @@
-package com.ionix.prueba.infrastructure.adapters.in.web;
+package com.ionix.prueba.users.infrastructure.adapters.in.web;
 
 import java.util.List;
 
@@ -12,8 +12,8 @@ import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
-import com.ionix.prueba.domain.model.user.User;
-import com.ionix.prueba.domain.ports.in.UserUseCase;
+import com.ionix.prueba.users.domain.model.user.User;
+import com.ionix.prueba.users.domain.ports.in.UserUseCase;
 
 @RestController
 @RequestMapping("/api/users")

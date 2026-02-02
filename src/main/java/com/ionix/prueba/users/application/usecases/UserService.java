@@ -1,11 +1,11 @@
-package com.ionix.prueba.application.usecases;
+package com.ionix.prueba.users.application.usecases;
 
 import java.util.List;
 import java.util.Optional;
 
-import com.ionix.prueba.domain.model.user.User;
-import com.ionix.prueba.domain.ports.in.UserUseCase;
-import com.ionix.prueba.domain.ports.out.UserRepositoryPort;
+import com.ionix.prueba.users.domain.model.user.User;
+import com.ionix.prueba.users.domain.ports.in.UserUseCase;
+import com.ionix.prueba.users.domain.ports.out.UserRepositoryPort;
 
 public class UserService implements UserUseCase {
     
