@@ -1,4 +1,4 @@
-package com.ionix.prueba.domain.ports.out.userrepositoryport;
+package com.ionix.prueba.domain.ports.out;
 
 import java.util.List;
 import java.util.Optional;
