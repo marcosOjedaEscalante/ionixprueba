@@ -8,7 +8,7 @@ import com.ionix.prueba.users.domain.ports.in.UserUseCase;
 import com.ionix.prueba.users.domain.ports.out.UserRepositoryPort;
 
 @Configuration
-public class BeanConfiguration {
+public class BeanConfigurationUser {
 
     @Bean
     public UserUseCase userUseCase(UserRepositoryPort userRepositoryPort) {
